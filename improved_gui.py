@@ -11,6 +11,7 @@ This enhanced GUI includes:
 6. Export functionality
 """
 
+import utils.http_session
 import utils.transport
 import utils.session
 import tkinter as tk
