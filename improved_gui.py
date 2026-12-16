@@ -11,6 +11,7 @@ This enhanced GUI includes:
 6. Export functionality
 """
 
+import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
